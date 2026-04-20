@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Factorial Calculator</title>
+
+<style>
+.container {
+    margin: 20px;
+    padding: 20px;
+    width: 300px;
+    border: 1px solid #ccc;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+    <h2>Factorial Calculator</h2>
+
+    <form action="FactorialServlet" method="post">
+
+        Enter a number:
+        <input type="number" name="number" min="0" max="20" required>
+        <br><br>
+
+        <input type="submit" value="Calculate Factorial">
+
+    </form>
+</div>
+
+</body>
+</html>
